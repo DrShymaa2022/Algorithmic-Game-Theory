@@ -10,3 +10,5 @@ https://youtu.be/C6EWVBNCxsc
 6.853 AGT:
 
 "If you care about algorithms for games with multiple players, and the players are each selfish and they have no reason to tell you the truth, and still you want to compute something..."
+
+Well, I didn't find this course lectures free online, but the idea interested me & I started searching on it and found a lot to tell...
